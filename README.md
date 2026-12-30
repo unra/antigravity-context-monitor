@@ -37,7 +37,7 @@
 ### Antigravity CLI
 
 ```bash
-agy plugin install https://github.com/pinchuan54/antigravity-context-monitor
+agy plugin install https://github.com/unra/antigravity-context-monitor
 ```
 
 ### Git Clone
@@ -45,13 +45,13 @@ agy plugin install https://github.com/pinchuan54/antigravity-context-monitor
 **macOS / Linux:**
 
 ```bash
-git clone https://github.com/pinchuan54/antigravity-context-monitor.git ~/.gemini/config/plugins/context-monitor
+git clone https://github.com/unra/antigravity-context-monitor.git ~/.gemini/config/plugins/context-monitor
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-git clone https://github.com/pinchuan54/antigravity-context-monitor.git "$env:USERPROFILE\.gemini\config\plugins\context-monitor"
+git clone https://github.com/unra/antigravity-context-monitor.git "$env:USERPROFILE\.gemini\config\plugins\context-monitor"
 ```
 
 After installing, open the auxiliary side pane (**+**) in any Antigravity conversation and select **Context** (no restart required).

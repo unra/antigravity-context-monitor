@@ -5,10 +5,10 @@
   "description": "Live sidebar monitor for current conversation context usage, prompt cache hit rate, and compaction threshold.",
   "author": {
     "name": "pinchuan54",
-    "url": "https://github.com/pinchuan54"
+    "url": "https://github.com/unra"
   },
-  "homepage": "https://github.com/pinchuan54/antigravity-context-monitor",
-  "repository": "https://github.com/pinchuan54/antigravity-context-monitor",
+  "homepage": "https://github.com/unra/antigravity-context-monitor",
+  "repository": "https://github.com/unra/antigravity-context-monitor",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Open the Context Monitor side panel",

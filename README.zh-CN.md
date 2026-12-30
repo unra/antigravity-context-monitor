@@ -37,7 +37,7 @@
 ### Antigravity CLI
 
 ```bash
-agy plugin install https://github.com/pinchuan54/antigravity-context-monitor
+agy plugin install https://github.com/unra/antigravity-context-monitor
 ```
 
 ### Git 克隆安装
@@ -45,13 +45,13 @@ agy plugin install https://github.com/pinchuan54/antigravity-context-monitor
 **macOS / Linux：**
 
 ```bash
-git clone https://github.com/pinchuan54/antigravity-context-monitor.git ~/.gemini/config/plugins/context-monitor
+git clone https://github.com/unra/antigravity-context-monitor.git ~/.gemini/config/plugins/context-monitor
 ```
 
 **Windows (PowerShell)：**
 
 ```powershell
-git clone https://github.com/pinchuan54/antigravity-context-monitor.git "$env:USERPROFILE\.gemini\config\plugins\context-monitor"
+git clone https://github.com/unra/antigravity-context-monitor.git "$env:USERPROFILE\.gemini\config\plugins\context-monitor"
 ```
 
 安装完成后无需重启 Antigravity，在任意对话右侧辅助面板（**+**）中选择 **Context** 即可打开。
